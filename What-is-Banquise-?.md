@@ -20,11 +20,11 @@ Or you can do the same for a small company IT network with:
 - a network file system (nfs)
 - an authentication (ldap/phpldapadmin/sssd)
 - a desktop state (Gnome, LibreOffice, Firefox, ...)
-\\
-\\
+
+
 Or you can mix, create, etc, Banquise is flexible.
-\\
-\\
+
+
 Starting from Alpha 3, with Banquise you can:
 
 - create your own types and groups of nodes, and set their desired states
