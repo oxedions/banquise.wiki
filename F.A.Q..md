@@ -2,7 +2,7 @@
 
 **Why is Banquise using Salt Stack, and not another deployment tool?**
 
-Salt Stack was choosen after testing all opensources deployment solutions, because it was the only tool powerfull and flexible enough to handle something like Banquise. Many other tools are great, but only Salt allows such advanced manipulation of data and data structure.
+Salt Stack was choosen after testing all opensources deployment solutions, because it was the only tool powerfull and flexible enough to handle something like Banquise. Many other tools are great, but only Salt currently allows such advanced manipulation of data and data structure.
 
 **There is no High Availability or Failover, do you plan to add it?**
 
