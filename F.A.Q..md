@@ -1,12 +1,12 @@
 # FAQ
-
 **Why is Banquise using Salt Stack, and not another deployment tool?**
 
-Salt Stack was choosen after testing all opensources deployment solutions, because it was the only tool powerfull and flexible enough to handle something like Banquise. Many other tools are great, but only Salt currently allows such advanced manipulation of data and data structure.
+Few opensources deployment solutions were tested for Banquise. Salt Stack was choosen because it was the only tool powerfull enough and flexible enough to handle something like Banquise.
+Ansible was also a good candidate but was lacking some features that would have been an issue for the futur.
 
 **There is no High Availability or Failover, do you plan to add it?**
 
-Yes. Major projects are HA, Failover and Multi-Islands. However, choice was made to first consolidate the Standalone version before developing the others.
+Yes. Major projects are HA/Failover and Multi-Islands. However, choice was made to first consolidate the Standalone version before developing the others.
 
 **Salt Stack is compatible with many Linux distributions, but not Banquise. Is it planed also?**
 
